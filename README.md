@@ -15,9 +15,10 @@ Please follow the instructions below to set up the project on your local machine
   Feel free to use docker containers if you're unable to install or use them.
 
 #### Backend:
-- Create a .env file and set your database credentials accordingly. 
-- Run `php artisan migrate --seed` to seed the database
-- Run `composer install` to install dependencies and then `php artisan serve` to start the server 
+- Create a .env file and set your database credentials accordingly
+- Run `composer install` to install dependencies
+- Run `php artisan migrate --seed` to create and seed the database
+- Run `php artisan serve` to start the server 
 
 
 #### Frontend:
