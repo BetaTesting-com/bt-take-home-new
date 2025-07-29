@@ -1,12 +1,10 @@
-## BetaTesting Take-Home Challenge
+## BetaTesting Take-Home Challenge | Project Setup
 
 This repository contains two separate projects: 
 - [backend](./backend): A Laravel API that serves data to the frontend.
 - [frontend](./frontend): A React application that consumes the API.
 
-Please use the instructions below to have it up and running locally, and follow the instructions provided by email
-to complete the tasks.
-
+Please follow the instructions below to set up the project on your local machine.
 
 ### Setup
 - We expect you to have the following installed on your machine to run this project:
@@ -24,3 +22,10 @@ to complete the tasks.
 
 #### Frontend:
 - Run `npm install` to install dependencies and then `npm run dev` to start the app
+
+
+### Assignments
+Follow the instructions provided by email to complete the tasks.
+If you have any questions or need help with the setup, feel free to reach out.
+
+We're excited to see what you'll build!
