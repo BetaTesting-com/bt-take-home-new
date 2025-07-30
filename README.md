@@ -10,7 +10,7 @@ Please follow the instructions below to set up the project on your local machine
 - We expect you to have the following installed on your machine to run this project:
   - PHP 8.2+, with Composer
   - Node 20+ (we recommend using NVM)
-  - Mysql 8+ (you can use Postgres or other compatible SQL dbms if you want)
+  - Mysql 8+
   
   Feel free to use docker containers if you're unable to install or use them.
 
